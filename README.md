@@ -1,6 +1,3 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
-
-
 # DevKart E-Commerce Website
 
 DevKart is a fully-fledged e-commerce website built with React, Next.js, Tailwind CSS, Node.js, and MongoDB. It provides a platform for users to browse, purchase, and manage products.
@@ -19,31 +16,42 @@ pnpm dev
 bun dev
 ```
 
+## Environment variables
+
+Create a `.env.local` (never commit it) with:
+
+| Variable | Purpose |
+| --- | --- |
+| `MONGO_URI` | MongoDB connection string |
+| `JWT_SECRET` | Secret used to sign login tokens |
+| `RAZOR_KEY` / `RAZOR_SECRET` | Razorpay API credentials |
+| `HOST` / `NEXT_PUBLIC_HOST` | Base URL of the app (e.g. `http://localhost:3000`) |
+
 ## Features
 
 - **User Authentication**: Allow users to sign up, log in, and manage their accounts securely.
-![alt text](image.png)
+![alt text](docs/image.png)
 
 - **Product Catalog**: Display a catalog of products with details such as name, description, price, and images.
-![alt text](chrome-capture-2024-3-22.gif)
+![alt text](docs/chrome-capture-2024-3-22.gif)
 
 - **Shopping Cart**: Enable users to add products to their shopping cart and proceed to checkout.
-![alt text](image-2.png)
+![alt text](docs/image-2.png)
 
 - **Order Management**: Allow users to view their order history and track the status of their orders.
-![alt text](image-3.png)
+![alt text](docs/image-3.png)
 
 - **Checkout**: Allow users to checkout and pay.
-![alt text](image-4.png)
+![alt text](docs/image-4.png)
 
 - **Payment Integration**: Integrate with Razorpay for secure online payments.
-![alt text](image-5.png)
+![alt text](docs/image-5.png)
 
 - **Admin Panel**: Provide an admin interface for managing products, orders, and user accounts.
 - **Responsive Design**: Ensure the website is optimized for various screen sizes and devices.
 - **Infinite Scroll**: Infinite scroll for items.
 - **React Top Scroll Bar**: Ensure the website is optimized for various screen sizes and devices.
-![alt text](chrome-capture-2024-3-23.gif)
+![alt text](docs/chrome-capture-2024-3-23.gif)
 
 ## APIs
 
